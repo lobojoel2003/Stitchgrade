@@ -1,0 +1,65 @@
+{
+	"name": "@stitchgrade/engine",
+	"version": "1.0.0",
+	"description": "Grading engine for knitting patterns: a small template language, repeat-aware rounding, shaping-rate checks, schematics and yardage.",
+	"license": "MIT",
+	"author": "Joel Stain Lobo",
+	"homepage": "https://github.com/lobojoel2003/Stitchgrade/tree/main/packages/engine#readme",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/lobojoel2003/Stitchgrade.git",
+		"directory": "packages/engine"
+	},
+	"bugs": "https://github.com/lobojoel2003/Stitchgrade/issues",
+	"keywords": [
+		"knitting",
+		"pattern",
+		"grading",
+		"sizes",
+		"schematic",
+		"yardage",
+		"template"
+	],
+	"type": "module",
+	"sideEffects": false,
+	"main": "./dist/index.js",
+	"types": "./dist/index.d.ts",
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"import": "./dist/index.js"
+		},
+		"./package.json": "./package.json"
+	},
+	"bin": {
+		"stitchgrade": "./dist/cli.js"
+	},
+	"files": [
+		"dist",
+		"!dist/**/*.test.*",
+		"README.md",
+		"LICENSE"
+	],
+	"engines": {
+		"node": ">=20"
+	},
+	"scripts": {
+		"build": "rm -rf dist && tsc -p tsconfig.build.json && chmod +x dist/cli.js",
+		"dev": "tsc -p tsconfig.build.json --watch --preserveWatchOutput",
+		"check": "tsc -p tsconfig.json --noEmit",
+		"lint": "eslint .",
+		"test": "vitest run --coverage",
+		"test:watch": "vitest"
+	},
+	"devDependencies": {
+		"@eslint/js": "^10.0.1",
+		"@types/node": "^22.19.0",
+		"@vitest/coverage-v8": "^5.1.2",
+		"eslint": "^10.17.0",
+		"eslint-config-prettier": "^10.1.8",
+		"globals": "^17.15.0",
+		"typescript": "~6.0.3",
+		"typescript-eslint": "^8.76.0",
+		"vitest": "^5.1.2"
+	}
+}
