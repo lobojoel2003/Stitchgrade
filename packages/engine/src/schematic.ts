@@ -197,7 +197,7 @@ export function buildSchematic(
 	const sleeveW = max((d) => Math.max(d.upperArm, d.cuff));
 	const sleeveH = max((d) => d.sleeveLength + d.capHeight);
 	const scale = Math.max(bodyW + sleeveW, Math.max(bodyH, sleeveH));
-	const fontSize = scale * 0.032;
+	const fontSize = scale * 0.027;
 	const pad = fontSize * 4.2;
 	const gap = fontSize * 7;
 
