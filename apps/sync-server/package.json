@@ -1,0 +1,28 @@
+{
+	"name": "@stitchgrade/sync-server",
+	"version": "1.0.0",
+	"private": true,
+	"description": "Optional, self-hosted sync server for Stitchgrade patterns. Zero dependencies.",
+	"license": "AGPL-3.0-only",
+	"type": "module",
+	"main": "server.js",
+	"bin": {
+		"stitchgrade-sync": "./server.js"
+	},
+	"engines": {
+		"node": ">=22"
+	},
+	"scripts": {
+		"start": "node server.js",
+		"check": "tsc -p jsconfig.json",
+		"lint": "eslint .",
+		"test": "node --test \"test/**/*.test.js\""
+	},
+	"devDependencies": {
+		"@eslint/js": "^10.0.1",
+		"@types/node": "^22.19.0",
+		"eslint": "^10.17.0",
+		"globals": "^17.15.0",
+		"typescript": "~6.0.3"
+	}
+}
