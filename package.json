@@ -1,0 +1,35 @@
+{
+	"name": "stitchgrade",
+	"version": "1.0.0",
+	"private": true,
+	"description": "Grade a knitting pattern across every size: named values, repeat-aware rounding, shaping checks, live schematics, yardage and per-size PDFs.",
+	"license": "AGPL-3.0-only",
+	"author": "Joel Stain Lobo",
+	"homepage": "https://github.com/lobojoel2003/Stitchgrade#readme",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/lobojoel2003/Stitchgrade.git"
+	},
+	"bugs": "https://github.com/lobojoel2003/Stitchgrade/issues",
+	"type": "module",
+	"packageManager": "pnpm@10.28.0",
+	"engines": {
+		"node": ">=22"
+	},
+	"scripts": {
+		"build": "pnpm -r build",
+		"dev": "pnpm --filter @stitchgrade/engine build && pnpm --parallel --filter @stitchgrade/engine --filter @stitchgrade/web dev",
+		"check": "pnpm -r check",
+		"lint": "prettier --check . && pnpm -r lint",
+		"format": "prettier --write .",
+		"test": "pnpm -r test",
+		"test:e2e": "pnpm --filter @stitchgrade/web test:e2e",
+		"version:check": "node scripts/version.mjs check",
+		"version:set": "node scripts/version.mjs set",
+		"release:notes": "node scripts/release-notes.mjs"
+	},
+	"devDependencies": {
+		"prettier": "^3.10.3",
+		"prettier-plugin-svelte": "^4.2.0"
+	}
+}
