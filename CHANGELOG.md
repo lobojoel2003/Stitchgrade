@@ -7,6 +7,11 @@ shares one version; each CI run also stamps a build number.
 
 ## [Unreleased]
 
+### Fixed
+
+- Releases published from the GitHub website now get the "Stitchgrade vX.Y.Z" title.
+- Dependabot no longer fails on the deliberate TypeScript 6.0 and Node 22 type holds.
+
 ## [1.0.0] - 2026-12-16
 
 The first release: write a knitting pattern once and grade it across every size.

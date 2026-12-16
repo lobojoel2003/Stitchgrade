@@ -73,7 +73,7 @@ jobs:
           if [[ "$TAG" == *-* ]]; then prerelease="--prerelease"; fi
           if gh release view "$TAG" >/dev/null 2>&1; then
             gh release upload "$TAG" release/* --clobber
-            gh release edit "$TAG" --notes-file release-notes.md
+            gh release edit "$TAG" --title "Stitchgrade ${TAG}" --notes-file release-notes.md
           else
             gh release create "$TAG" release/* --title "Stitchgrade ${TAG}" --notes-file release-notes.md --verify-tag $prerelease
           fi
