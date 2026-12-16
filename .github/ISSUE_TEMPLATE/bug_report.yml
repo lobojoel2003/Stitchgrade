@@ -1,0 +1,27 @@
+name: Bug report
+description: A number came out wrong, or something in the app broke
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: pattern
+    attributes:
+      label: Pattern details
+      description: The formula, sizes and gauge involved — or attach the `.stitchgrade.json` file (remove anything private first).
+  - type: input
+    id: version
+    attributes:
+      label: Version and build
+      description: Shown in the footer and under Settings → About, e.g. "1.0.0 (build 42 · 1a2b3c4)".
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and OS

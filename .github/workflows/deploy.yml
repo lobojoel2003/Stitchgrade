@@ -1,0 +1,70 @@
+name: Deploy to GitHub Pages
+
+# Publishes the web app on every push to main. Enable it once in
+# Settings → Pages → Build and deployment → Source: "GitHub Actions".
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Build
+    runs-on: ubuntu-latest
+    outputs:
+      enabled: ${{ steps.pages.outputs.enabled }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Is GitHub Pages enabled?
+        id: pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh api "repos/${GITHUB_REPOSITORY}/pages" --silent 2>/dev/null; then
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+            echo "::notice title=GitHub Pages is off::Enable it in Settings → Pages → Source: GitHub Actions to publish the live app."
+          fi
+      - uses: pnpm/action-setup@v6
+        if: steps.pages.outputs.enabled == 'true'
+      - uses: actions/setup-node@v7
+        if: steps.pages.outputs.enabled == 'true'
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - if: steps.pages.outputs.enabled == 'true'
+        run: pnpm install --frozen-lockfile
+      - name: Build
+        if: steps.pages.outputs.enabled == 'true'
+        env:
+          STITCHGRADE_BUILD: ${{ github.run_number }}
+          BASE_PATH: /${{ github.event.repository.name }}
+        run: pnpm build
+      - uses: actions/configure-pages@v6
+        if: steps.pages.outputs.enabled == 'true'
+      - uses: actions/upload-pages-artifact@v5
+        if: steps.pages.outputs.enabled == 'true'
+        with:
+          path: apps/web/build
+
+  deploy:
+    name: Deploy
+    needs: build
+    if: needs.build.outputs.enabled == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
