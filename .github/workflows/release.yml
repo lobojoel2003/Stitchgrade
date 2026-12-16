@@ -1,10 +1,13 @@
 name: Release
 
 # Push a tag like v1.2.3 (matching every package.json and a CHANGELOG
-# section) to test, build and publish a GitHub release with artifacts.
+# section), or publish a release for it on GitHub, to test, build and attach
+# the artifacts. Re-runs are safe: assets are replaced, notes rewritten.
 on:
   push:
     tags: ['v*.*.*']
+  release:
+    types: [published]
   workflow_dispatch:
     inputs:
       tag:
@@ -15,7 +18,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: release-${{ github.ref }}
+  group: release-${{ inputs.tag || github.ref_name }}
   cancel-in-progress: false
 
 jobs:

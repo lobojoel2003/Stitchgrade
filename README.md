@@ -279,7 +279,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for conventions.
   `v1.0.0 · build 42 · 1a2b3c4` in its footer and under **Settings → About**, and
   every release contains a `BUILD_INFO.json`.
 - **Changes** are recorded in [CHANGELOG.md](CHANGELOG.md).
-- **Releases** are cut by tagging: `pnpm version:set 1.1.0`, add a `## [1.1.0]`
+- **Releases** are cut by tagging (or by publishing a release for the tag on GitHub): `pnpm version:set 1.1.0`, add a `## [1.1.0]`
   section to the changelog, commit, then `git tag -a v1.1.0 -m "Stitchgrade 1.1.0"`
   and push the tag. The release workflow checks the tag matches every version, runs
   the full test suite, and publishes a GitHub release with the web app, the engine
