@@ -12,7 +12,11 @@ export default defineConfig({
 	use: {
 		baseURL: `http://localhost:${port}`,
 		trace: 'retain-on-failure',
-		acceptDownloads: true
+		acceptDownloads: true,
+		// optional: use an already-installed Chromium instead of `playwright install`
+		launchOptions: process.env.PLAYWRIGHT_CHROMIUM_PATH
+			? { executablePath: process.env.PLAYWRIGHT_CHROMIUM_PATH }
+			: {}
 	},
 	projects: [{ name: 'chromium', use: { ...devices['Desktop Chrome'] } }],
 	webServer: {
