@@ -1,0 +1,618 @@
+{
+	"format": "stitchgrade",
+	"version": 1,
+	"id": "p_harbor",
+	"title": "Harbor Pullover",
+	"designer": "Stitchgrade example",
+	"description": "A classic set-in-sleeve pullover, worked in the round to the underarms, then back and forth. Nine sizes, 34–68 in finished chest.",
+	"units": "in",
+	"createdAt": "2026-01-01T00:00:00.000Z",
+	"updatedAt": "2026-01-01T00:00:00.000Z",
+	"rev": 1,
+	"deletedAt": null,
+	"sizes": [
+		{
+			"id": "s_xs",
+			"label": "XS"
+		},
+		{
+			"id": "s_s",
+			"label": "S"
+		},
+		{
+			"id": "s_m",
+			"label": "M"
+		},
+		{
+			"id": "s_l",
+			"label": "L"
+		},
+		{
+			"id": "s_1x",
+			"label": "1X"
+		},
+		{
+			"id": "s_2x",
+			"label": "2X"
+		},
+		{
+			"id": "s_3x",
+			"label": "3X"
+		},
+		{
+			"id": "s_4x",
+			"label": "4X"
+		},
+		{
+			"id": "s_5x",
+			"label": "5X"
+		}
+	],
+	"chart": [
+		{
+			"id": "r_bust",
+			"key": "bust",
+			"label": "Bust",
+			"length": true,
+			"values": {
+				"s_xs": 30,
+				"s_s": 34,
+				"s_m": 38,
+				"s_l": 42,
+				"s_1x": 46,
+				"s_2x": 50,
+				"s_3x": 54,
+				"s_4x": 58,
+				"s_5x": 62
+			}
+		},
+		{
+			"id": "r_ease",
+			"key": "ease",
+			"label": "Ease at bust",
+			"length": true,
+			"values": {
+				"s_xs": 4.5,
+				"s_s": 4,
+				"s_m": 4.5,
+				"s_l": 4.5,
+				"s_1x": 4.5,
+				"s_2x": 5,
+				"s_3x": 5,
+				"s_4x": 5.5,
+				"s_5x": 6
+			}
+		},
+		{
+			"id": "r_body_length",
+			"key": "body_length",
+			"label": "Hem to underarm",
+			"length": true,
+			"values": {
+				"s_xs": 14,
+				"s_s": 14.5,
+				"s_m": 14.5,
+				"s_l": 15,
+				"s_1x": 15,
+				"s_2x": 15.5,
+				"s_3x": 15.5,
+				"s_4x": 16,
+				"s_5x": 16
+			}
+		},
+		{
+			"id": "r_armhole",
+			"key": "armhole",
+			"label": "Armhole depth",
+			"length": true,
+			"values": {
+				"s_xs": 6.5,
+				"s_s": 7,
+				"s_m": 7.5,
+				"s_l": 7.75,
+				"s_1x": 8.25,
+				"s_2x": 8.75,
+				"s_3x": 9.25,
+				"s_4x": 9.75,
+				"s_5x": 10.25
+			}
+		},
+		{
+			"id": "r_cross_back",
+			"key": "cross_back",
+			"label": "Cross back",
+			"length": true,
+			"values": {
+				"s_xs": 13.5,
+				"s_s": 14,
+				"s_m": 15,
+				"s_l": 15.5,
+				"s_1x": 16,
+				"s_2x": 16.5,
+				"s_3x": 17,
+				"s_4x": 17.5,
+				"s_5x": 18
+			}
+		},
+		{
+			"id": "r_upper_arm",
+			"key": "upper_arm",
+			"label": "Upper arm",
+			"length": true,
+			"values": {
+				"s_xs": 9.75,
+				"s_s": 10.25,
+				"s_m": 11,
+				"s_l": 12,
+				"s_1x": 13.5,
+				"s_2x": 15.5,
+				"s_3x": 17,
+				"s_4x": 18.5,
+				"s_5x": 19.5
+			}
+		},
+		{
+			"id": "r_wrist",
+			"key": "wrist",
+			"label": "Wrist",
+			"length": true,
+			"values": {
+				"s_xs": 5.75,
+				"s_s": 6,
+				"s_m": 6.25,
+				"s_l": 6.5,
+				"s_1x": 7,
+				"s_2x": 7.5,
+				"s_3x": 8,
+				"s_4x": 8.5,
+				"s_5x": 9
+			}
+		},
+		{
+			"id": "r_sleeve_length",
+			"key": "sleeve_length",
+			"label": "Underarm to cuff",
+			"length": true,
+			"values": {
+				"s_xs": 16.5,
+				"s_s": 17,
+				"s_m": 17,
+				"s_l": 17.5,
+				"s_1x": 17.5,
+				"s_2x": 18,
+				"s_3x": 18,
+				"s_4x": 18.5,
+				"s_5x": 18.5
+			}
+		}
+	],
+	"gauge": {
+		"stitches": 20,
+		"rows": 28,
+		"over": 4,
+		"stitch": "stockinette",
+		"needle": "US 7 (4.5 mm)"
+	},
+	"yarn": {
+		"name": "Worsted-weight wool",
+		"skeinLength": 220,
+		"lengthUnit": "yd",
+		"skeinWeight": 100,
+		"swatch": {
+			"width": 6,
+			"height": 6,
+			"weight": 16
+		},
+		"allowance": 10
+	},
+	"values": [
+		{
+			"id": "v_body_sts",
+			"key": "body_sts",
+			"label": "Body cast-on",
+			"group": "Body",
+			"kind": "stitches",
+			"formula": "even((bust + ease) * sts_per_in)",
+			"rounding": "nearest",
+			"repeat": {
+				"multiple": 4,
+				"plus": 0
+			},
+			"finished": {
+				"label": "Chest",
+				"factor": 1
+			},
+			"shaping": null,
+			"min": 1,
+			"note": "2×2 rib in the round needs a multiple of 4."
+		},
+		{
+			"id": "v_rib_rows",
+			"key": "rib_rows",
+			"label": "Hem rib rounds",
+			"group": "Body",
+			"kind": "rows",
+			"formula": "2.5 * rows_per_in",
+			"rounding": "nearest",
+			"repeat": null,
+			"finished": null,
+			"shaping": null,
+			"min": 1,
+			"note": ""
+		},
+		{
+			"id": "v_half_sts",
+			"key": "half_sts",
+			"label": "Front / back",
+			"group": "Body",
+			"kind": "stitches",
+			"formula": "body_sts / 2",
+			"rounding": "down",
+			"repeat": null,
+			"finished": null,
+			"shaping": null,
+			"min": 1,
+			"note": ""
+		},
+		{
+			"id": "v_shoulder_sts",
+			"key": "shoulder_sts",
+			"label": "Across shoulders",
+			"group": "Armholes",
+			"kind": "stitches",
+			"formula": "even((cross_back + 1) * sts_per_in)",
+			"rounding": "nearest",
+			"repeat": null,
+			"finished": {
+				"label": "Shoulder width",
+				"factor": 1
+			},
+			"shaping": null,
+			"min": 1,
+			"note": ""
+		},
+		{
+			"id": "v_armhole_bo",
+			"key": "armhole_bo",
+			"label": "Underarm bind-off",
+			"group": "Armholes",
+			"kind": "stitches",
+			"formula": "max(2, (half_sts - shoulder_sts) / 2 * 0.5)",
+			"rounding": "nearest",
+			"repeat": null,
+			"finished": null,
+			"shaping": null,
+			"min": 1,
+			"note": ""
+		},
+		{
+			"id": "v_back_sts",
+			"key": "back_sts",
+			"label": "After bind-off",
+			"group": "Armholes",
+			"kind": "stitches",
+			"formula": "half_sts - 2 * armhole_bo",
+			"rounding": "nearest",
+			"repeat": null,
+			"finished": null,
+			"shaping": null,
+			"min": 1,
+			"note": ""
+		},
+		{
+			"id": "v_armhole_rows",
+			"key": "armhole_rows",
+			"label": "Armhole shaping rows",
+			"group": "Armholes",
+			"kind": "rows",
+			"formula": "armhole * 0.6 * rows_per_in",
+			"rounding": "down",
+			"repeat": null,
+			"finished": null,
+			"shaping": null,
+			"min": 1,
+			"note": ""
+		},
+		{
+			"id": "v_armhole_dec",
+			"key": "armhole_dec",
+			"label": "Armhole decreases",
+			"group": "Armholes",
+			"kind": "shaping",
+			"formula": "",
+			"rounding": "nearest",
+			"repeat": null,
+			"finished": null,
+			"shaping": {
+				"from": "back_sts",
+				"to": "shoulder_sts",
+				"over": "armhole_rows",
+				"perRow": 2,
+				"minEvery": 2,
+				"step": 2,
+				"order": "frequent-first"
+			},
+			"min": null,
+			"note": ""
+		},
+		{
+			"id": "v_neck_sts",
+			"key": "neck_sts",
+			"label": "Back neck",
+			"group": "Neck",
+			"kind": "stitches",
+			"formula": "even(cross_back * 0.42 * sts_per_in)",
+			"rounding": "nearest",
+			"repeat": null,
+			"finished": {
+				"label": "Neck width",
+				"factor": 1
+			},
+			"shaping": null,
+			"min": 1,
+			"note": ""
+		},
+		{
+			"id": "v_shoulder_each",
+			"key": "shoulder_each",
+			"label": "Each shoulder",
+			"group": "Neck",
+			"kind": "stitches",
+			"formula": "(shoulder_sts - neck_sts) / 2",
+			"rounding": "nearest",
+			"repeat": null,
+			"finished": null,
+			"shaping": null,
+			"min": 1,
+			"note": ""
+		},
+		{
+			"id": "v_neck_dec_reps",
+			"key": "neck_dec_reps",
+			"label": "Front neck decreases",
+			"group": "Neck",
+			"kind": "count",
+			"formula": "round(neck_sts * 0.2)",
+			"rounding": "nearest",
+			"repeat": null,
+			"finished": null,
+			"shaping": null,
+			"min": null,
+			"note": ""
+		},
+		{
+			"id": "v_front_neck_bo",
+			"key": "front_neck_bo",
+			"label": "Front neck bind-off",
+			"group": "Neck",
+			"kind": "stitches",
+			"formula": "neck_sts - 2 * neck_dec_reps",
+			"rounding": "nearest",
+			"repeat": null,
+			"finished": null,
+			"shaping": null,
+			"min": 1,
+			"note": ""
+		},
+		{
+			"id": "v_front_neck_split",
+			"key": "front_neck_split",
+			"label": "Before neck bind-off",
+			"group": "Neck",
+			"kind": "stitches",
+			"formula": "shoulder_each + neck_dec_reps",
+			"rounding": "nearest",
+			"repeat": null,
+			"finished": null,
+			"shaping": null,
+			"min": 1,
+			"note": ""
+		},
+		{
+			"id": "v_armhole_to_neck",
+			"key": "armhole_to_neck",
+			"label": "Armhole at neck split",
+			"group": "Neck",
+			"kind": "length",
+			"formula": "armhole - 2.5",
+			"rounding": "none",
+			"repeat": null,
+			"finished": null,
+			"shaping": null,
+			"min": null,
+			"note": ""
+		},
+		{
+			"id": "v_neckband_sts",
+			"key": "neckband_sts",
+			"label": "Neckband pick-up",
+			"group": "Neck",
+			"kind": "stitches",
+			"formula": "roundTo((neck_sts * 2 + 2.5 * 2 * rows_per_in * 0.75) * 0.9, 4)",
+			"rounding": "nearest",
+			"repeat": {
+				"multiple": 4,
+				"plus": 0
+			},
+			"finished": null,
+			"shaping": null,
+			"min": 1,
+			"note": ""
+		},
+		{
+			"id": "v_cuff_sts",
+			"key": "cuff_sts",
+			"label": "Cuff cast-on",
+			"group": "Sleeves",
+			"kind": "stitches",
+			"formula": "roundTo((wrist + 2) * sts_per_in, 4)",
+			"rounding": "nearest",
+			"repeat": {
+				"multiple": 4,
+				"plus": 0
+			},
+			"finished": {
+				"label": "Cuff",
+				"factor": 1
+			},
+			"shaping": null,
+			"min": 1,
+			"note": ""
+		},
+		{
+			"id": "v_upper_arm_sts",
+			"key": "upper_arm_sts",
+			"label": "Upper arm",
+			"group": "Sleeves",
+			"kind": "stitches",
+			"formula": "even((upper_arm + 2) * sts_per_in)",
+			"rounding": "nearest",
+			"repeat": null,
+			"finished": {
+				"label": "Upper arm",
+				"factor": 1
+			},
+			"shaping": null,
+			"min": 1,
+			"note": ""
+		},
+		{
+			"id": "v_sleeve_rows",
+			"key": "sleeve_rows",
+			"label": "Rounds for increases",
+			"group": "Sleeves",
+			"kind": "rows",
+			"formula": "(sleeve_length - 2.5 - 1.5) * rows_per_in",
+			"rounding": "down",
+			"repeat": null,
+			"finished": null,
+			"shaping": null,
+			"min": 1,
+			"note": ""
+		},
+		{
+			"id": "v_sleeve_inc",
+			"key": "sleeve_inc",
+			"label": "Sleeve increases",
+			"group": "Sleeves",
+			"kind": "shaping",
+			"formula": "",
+			"rounding": "nearest",
+			"repeat": null,
+			"finished": null,
+			"shaping": {
+				"from": "cuff_sts",
+				"to": "upper_arm_sts",
+				"over": "sleeve_rows",
+				"perRow": 2,
+				"minEvery": 4,
+				"step": 1,
+				"order": "spaced-first"
+			},
+			"min": null,
+			"note": ""
+		},
+		{
+			"id": "v_cap_start_sts",
+			"key": "cap_start_sts",
+			"label": "Cap after bind-off",
+			"group": "Sleeve cap",
+			"kind": "stitches",
+			"formula": "upper_arm_sts - 2 * armhole_bo",
+			"rounding": "nearest",
+			"repeat": null,
+			"finished": null,
+			"shaping": null,
+			"min": 1,
+			"note": ""
+		},
+		{
+			"id": "v_cap_top_sts",
+			"key": "cap_top_sts",
+			"label": "Cap top",
+			"group": "Sleeve cap",
+			"kind": "stitches",
+			"formula": "even(upper_arm_sts * 0.34)",
+			"rounding": "nearest",
+			"repeat": null,
+			"finished": null,
+			"shaping": null,
+			"min": 1,
+			"note": ""
+		},
+		{
+			"id": "v_cap_rows",
+			"key": "cap_rows",
+			"label": "Cap rows",
+			"group": "Sleeve cap",
+			"kind": "rows",
+			"formula": "(armhole - 1.5) * rows_per_in",
+			"rounding": "down",
+			"repeat": null,
+			"finished": null,
+			"shaping": null,
+			"min": 1,
+			"note": ""
+		},
+		{
+			"id": "v_cap_dec",
+			"key": "cap_dec",
+			"label": "Cap decreases",
+			"group": "Sleeve cap",
+			"kind": "shaping",
+			"formula": "",
+			"rounding": "nearest",
+			"repeat": null,
+			"finished": null,
+			"shaping": {
+				"from": "cap_start_sts",
+				"to": "cap_top_sts",
+				"over": "cap_rows",
+				"perRow": 2,
+				"minEvery": 2,
+				"step": 2,
+				"order": "frequent-first"
+			},
+			"min": null,
+			"note": ""
+		}
+	],
+	"schematic": {
+		"garment": "pullover",
+		"dims": {
+			"chest": "body_sts.finished",
+			"bodyLength": "body_length",
+			"armholeDepth": "armhole",
+			"shoulderWidth": "shoulder_sts.finished",
+			"neckWidth": "neck_sts.finished",
+			"neckDepth": "2.5",
+			"upperArm": "upper_arm_sts.finished",
+			"cuff": "cuff_sts.finished",
+			"sleeveLength": "sleeve_length",
+			"capHeight": "cap_rows / rows_per_in"
+		}
+	},
+	"text": "{! Everything in braces is graded. Hover a value in the preview to see where it comes from. }\n# Body\nWith the smaller needle, cast on {body_sts} sts. Join to work in the round without twisting and place a beginning-of-round marker.\n\n**Rib round:** *K2, p2; rep from * to end.\nWork in rib for {rib_rows} rounds.\n\nChange to the larger needle. Next round: Knit {half_sts} sts, place side marker, knit to end.\nWork in stockinette until the piece measures {body_length} from the cast-on edge.\n\n# Divide for front and back\nNext round: *Bind off {armhole_bo} sts, knit to {armhole_bo} sts before the side marker, bind off {armhole_bo} sts and remove the marker; rep from * once more. {back_sts} sts remain each for the front and back.\nPlace the front sts on hold and work the back sts back and forth.\n\n## Back armhole\n**Decrease row (RS):** K1, ssk, knit to the last 3 sts, k2tog, k1 — 2 sts decreased.\nWork a decrease row every {armhole_dec.every | ord} row {armhole_dec.reps} times.\n{#if armhole_dec.reps2 > 0}Then work a decrease row every {armhole_dec.every2 | ord} row {armhole_dec.reps2} times.\n{/if}{shoulder_sts} sts remain.\nWork even until the armhole measures {armhole}, ending after a WS row.\n\n**Shoulders:** Knit {shoulder_each} sts and place them on hold, bind off {neck_sts} sts for the back neck, knit to end. Place the remaining {shoulder_each} sts on hold.\n\n## Front\nReturn the front sts to the needle and work the armhole as for the back until the armhole measures {armhole_to_neck}, ending after a WS row.\n**Neck:** Knit {front_neck_split} sts, bind off {front_neck_bo} sts, knit to end. Working each side separately, decrease 1 st at the neck edge every RS row {neck_dec_reps} times. {shoulder_each} sts remain for each shoulder.\nWork even until the front matches the back. Join the shoulders with a three-needle bind-off.\n\n# Sleeves\nWith the smaller needle, cast on {cuff_sts} sts. Join in the round and work in 2×2 rib for 2½ in.\nChange to the larger needle and knit 1 round.\n**Increase round:** K1, m1L, knit to the last st, m1R, k1 — 2 sts increased.\nWork an increase round every {sleeve_inc.every | ord} round {sleeve_inc.reps} times.\n{#if sleeve_inc.reps2 > 0}Then work an increase round every {sleeve_inc.every2 | ord} round {sleeve_inc.reps2} times.\n{/if}{upper_arm_sts} sts. Work even until the sleeve measures {sleeve_length} from the cast-on edge.\n\n## Cap\nBind off {armhole_bo} sts at the beginning of the next 2 rows. {cap_start_sts} sts remain.\nDecrease 1 st at each end of every {cap_dec.every | ord} row {cap_dec.reps} times.\n{#if cap_dec.reps2 > 0}Then decrease at each end of every {cap_dec.every2 | ord} row {cap_dec.reps2} times.\n{/if}Bind off the remaining {cap_top_sts} sts.\n\n# Finishing\nSet in the sleeves. With the smaller needle, pick up {neckband_sts} sts around the neck and work 2×2 rib for 1 in. Bind off loosely in pattern.\n{#sizes 3X..5X}Work 4 short rows across the back neck before the neckband for extra rise.\n{/sizes}Weave in ends and block to the schematic measurements.\n",
+	"overrides": {},
+	"comments": [
+		{
+			"id": "c_example",
+			"target": {
+				"valueId": "v_body_sts",
+				"sizeId": "s_s"
+			},
+			"author": "Tech editor",
+			"body": "Size S breaks the 2×2 rib. Can we go to 192 and keep the ease?",
+			"createdAt": "2026-01-01T00:00:00.000Z",
+			"updatedAt": "2026-01-01T00:00:00.000Z",
+			"resolved": false,
+			"parent": null
+		}
+	],
+	"formatting": {
+		"groupSize": 4,
+		"collapseEqual": true,
+		"fractions": "quarter",
+		"paper": "letter"
+	}
+}
